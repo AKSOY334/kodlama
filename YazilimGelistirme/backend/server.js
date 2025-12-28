@@ -6,6 +6,7 @@ import authRoutes from './routes/auth.js';
 import taskRoutes from './routes/tasks.js';
 import attachmentRoutes from './routes/attachments.js';
 import adminRoutes from './routes/admin.js';
+import universityRoutes from './routes/university.js';
 import { errorHandler, notFoundHandler } from './middleware/errorHandler.js';
 
 // Environment variables
@@ -34,6 +35,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/tasks', taskRoutes);
 app.use('/api/attachments', attachmentRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/university', universityRoutes);
 
 // 404 Handler
 app.use(notFoundHandler);
@@ -49,6 +51,7 @@ app.listen(PORT, () => {
   console.log(`📋 Tasks API: http://localhost:${PORT}/api/tasks`);
   console.log(`📎 Attachments API: http://localhost:${PORT}/api/attachments`);
   console.log(`🛠️ Admin API: http://localhost:${PORT}/api/admin`);
+  console.log(`🎓 University API: http://localhost:${PORT}/api/university`);
 });
 
 export default app;
